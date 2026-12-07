@@ -296,7 +296,7 @@ function renderPortfolio(filter = 'all') {
 // ==================== PLAY GAME (NEW TAB + AUTO FULLSCREEN) ====================
 function playGame(slug, name) {
     // Simply open the game's index page in a new tab
-    const gameUrl = `/home/games/${slug}`;
+    const gameUrl = `/mukeshgames/games/${slug}`;
     window.open(gameUrl, '_blank');
 }
 // ==================== HANDLE ORIENTATION ====================
